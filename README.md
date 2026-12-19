@@ -32,8 +32,6 @@ My current professional direction is Embedded AI, Edge Systems Engineering and d
 
 Open to engineering opportunities in Spain and Europe, including relocation.
 
-ecture** — End-to-end system design, observability stacks, and production-grade engineering
-
 ---
 ## Research
 
