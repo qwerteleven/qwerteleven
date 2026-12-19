@@ -1,25 +1,38 @@
 # Leopoldo López Reverón
-### Senior Normal Person (SNP)
+### Embedded & Edge AI Systems Engineer GPU Inference · Real-Time Video · Distributed Edge Systems
 
-> I build AI that works in the real world — industrial floors, maritime decks, and edge-constrained hardware where latency, reliability, and observability are non-negotiable.
+
+> I build AI systems that operate on real-world hardware, combining accelerated inference, real-time perception and software systems engineering.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leopoldo-lopez-62a4341b8/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:leopoldolopez.dev@gmail.com)
 [![GoogleSchoolar](https://img.shields.io/badge/Google%20scholar-8A2BE2)](https://scholar.google.es/citations?user=gbB0ZbcAAAAJ&hl)
 
+# About
 
----
+I am an Embedded & Edge AI Systems Engineer focused on building and deploying AI systems on resource-constrained hardware.
 
-## What I Do
+My experience lies at the intersection of GPU-accelerated inference, real-time video processing, computer vision and software systems engineering.
 
-I currently work as a ML Engineer, designing end-to-end AI systems, guiding cross-functional teams, and taking applied research through to production deployment.
+During my work at QAISC, I developed production-oriented components for multi-site Edge AI deployments, including:
 
-My core focus areas:
+- **GPU inference management:** Built a FastAPI-based service managing model loading, inference and unloading on NVIDIA Jetson, with per-model CUDA subprocesses, memory budgets and lifecycle control.
+- **Real-time video systems:** Designed an Edge streaming service integrating VidGear, custom-compiled FFmpeg, NVDEC/NVENC acceleration, RTSP and WebRTC workflows, with real-time AI metadata and geospatial overlays.
+- **Geospatial perception:** Developed an automated PTZ camera calibration system using DPT-based horizon segmentation, virtual camera transformations and pixel-to-GPS projection.
+- **Maritime OCR:** Built a multi-stage OCR pipeline combining MixNet and CLIP4STR, deployed with TensorRT FP16 on Jetson NX and used on multiple operational cameras.
+- **Industrial computer vision:** Trained YOLOv7-based PPE detection models and contributed to a modular worker–PPE perception system published in *Automation in Construction*.
 
-- **Edge AI & Real-Time Computer Vision** — Deploying optimized models (TensorRT, ONNX, CUDA) on constrained hardware with strict latency budgets
-- **Model Optimization** — Quantization, pruning, distillation, GPU acceleration, and streaming pipelines
-- **Industrial & Maritime AI** — PPE detection, depth estimation, multi-object tracking, and perception for complex real-world environments
-- **Systems Architecture** — End-to-end system design, observability stacks, and production-grade engineering
+I am also the first author of a Q1 publication on automated PPE compliance monitoring in industrial environments.
+
+I am particularly interested in systems where AI inference runs close to the data, with predictable resource consumption, low latency and the ability to operate under constrained connectivity.
+
+My current professional direction is Embedded AI, Edge Systems Engineering and distributed intelligence infrastructure, with a growing focus on device lifecycle management, system reliability and secure distributed deployments.
+
+**Areas of interest:** Embedded AI · Edge Computing · GPU Inference · Real-Time Systems · Distributed Edge Infrastructure · Computer Vision.
+
+Open to engineering opportunities in Spain and Europe, including relocation.
+
+ecture** — End-to-end system design, observability stacks, and production-grade engineering
 
 ---
 ## Research
