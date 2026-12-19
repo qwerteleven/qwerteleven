@@ -1,53 +1,56 @@
 # Leopoldo López Reverón
-### Embedded & Edge AI Systems Engineer GPU Inference · Real-Time Video · Distributed Edge Systems
 
+### Embedded & Edge AI Systems Engineer
 
-> I build AI systems that operate on real-world hardware, combining accelerated inference, real-time perception and software systems engineering.
+I build AI systems that operate on real-world hardware, combining GPU-accelerated inference, real-time perception and systems engineering.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leopoldo-lopez-62a4341b8/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:leopoldolopez.dev@gmail.com)
-[![GoogleSchoolar](https://img.shields.io/badge/Google%20scholar-8A2BE2)](https://scholar.google.es/citations?user=gbB0ZbcAAAAJ&hl)
+My experience spans industrial and maritime AI deployments, NVIDIA Jetson platforms, GPU resource management, hardware-accelerated video pipelines and geospatial computer vision.
 
-# About
+## Engineering Focus
 
-I am an Embedded & Edge AI Systems Engineer focused on building and deploying AI systems on resource-constrained hardware.
+- **Embedded AI:** NVIDIA Jetson, CUDA, TensorRT, ONNX Runtime, model lifecycle management.
+- **Real-Time Systems:** FFmpeg, NVDEC/NVENC, RTSP, WebRTC, multiprocessing and streaming pipelines.
+- **Computer Vision:** Object detection, OCR, segmentation, pose estimation and multi-stage perception.
+- **Geospatial Perception:** PTZ camera calibration, horizon-based calibration, pixel-to-GPS transformations and geofencing.
+- **Edge Systems:** FastAPI services, Linux, RabbitMQ integration, resource monitoring and distributed deployments.
 
-My experience lies at the intersection of GPU-accelerated inference, real-time video processing, computer vision and software systems engineering.
+## Selected Engineering Work
 
-During my work at QAISC, I developed production-oriented components for multi-site Edge AI deployments, including:
+### GPU Inference & Model Lifecycle Management
+Developed a FastAPI-based GPU service for NVIDIA Jetson, using independent CUDA subprocesses per model, memory-aware loading, request queueing and controlled model unloading.
 
-- **GPU inference management:** Built a FastAPI-based service managing model loading, inference and unloading on NVIDIA Jetson, with per-model CUDA subprocesses, memory budgets and lifecycle control.
-- **Real-time video systems:** Designed an Edge streaming service integrating VidGear, custom-compiled FFmpeg, NVDEC/NVENC acceleration, RTSP and WebRTC workflows, with real-time AI metadata and geospatial overlays.
-- **Geospatial perception:** Developed an automated PTZ camera calibration system using DPT-based horizon segmentation, virtual camera transformations and pixel-to-GPS projection.
-- **Maritime OCR:** Built a multi-stage OCR pipeline combining MixNet and CLIP4STR, deployed with TensorRT FP16 on Jetson NX and used on multiple operational cameras.
-- **Industrial computer vision:** Trained YOLOv7-based PPE detection models and contributed to a modular worker–PPE perception system published in *Automation in Construction*.
+### Real-Time Edge Video Processing
+Designed an Edge streaming service using VidGear and custom-compiled FFmpeg, integrating NVDEC/NVENC acceleration, AI metadata overlays, geofencing and RTSP/WebRTC workflows.
 
-I am also the first author of a Q1 publication on automated PPE compliance monitoring in industrial environments.
+### Automated PTZ Camera Calibration
+Developed horizon-based camera calibration using DPT segmentation, sinusoidal correction and image-to-GPS transformations, including visualization of geographic uncertainty.
 
-I am particularly interested in systems where AI inference runs close to the data, with predictable resource consumption, low latency and the ability to operate under constrained connectivity.
+### Maritime OCR
+Designed a multi-stage OCR system combining MixNet and CLIP4STR, with TensorRT FP16 deployment on Jetson NX and operational deployment across multiple cameras.
 
-My current professional direction is Embedded AI, Edge Systems Engineering and distributed intelligence infrastructure, with a growing focus on device lifecycle management, system reliability and secure distributed deployments.
+### Applied Computer Vision Research
+First-author publication:
 
-**Areas of interest:** Embedded AI · Edge Computing · GPU Inference · Real-Time Systems · Distributed Edge Infrastructure · Computer Vision.
+**Automated PPE Compliance Monitoring in Industrial Environments Using Deep Learning-Based Detection and Pose Estimation**
 
-Open to engineering opportunities in Spain and Europe, including relocation.
+*Automation in Construction*, 2025.
 
----
-## Research
+[Read the publication](https://doi.org/10.1016/j.autcon.2025.106231)
 
-**Automated PPE Compliance Monitoring in Industrial Environments**  
-*Leopoldo López et al. — **Automation in Construction**, 2025, Elsevier*
+## Independent Research
 
-> Real-time multi-modal perception system for PPE detection deployed across 6 production environments running 24/7. First-author publication in a Q1 journal.
+- [VISOR — Real-Time Multimodal Video Engine](https://github.com/qwerteleven/VISOR)
+- [Ergo — Data-Free Functional Distillation](https://github.com/qwerteleven/Ergo-1.1T-DFD-37B-Unstitched)
+- [Face Detection Benchmark](https://github.com/qwerteleven/Benchmark-Face-detection-classic-and-neural-networks)
+- [Monocular 3D Map Reconstruction](https://github.com/qwerteleven/Monocular-3d-map-reconstruction)
 
-**Key results:**
-- +5 F1 points over state of the art on a custom industrial dataset
-- 10× inference speedup via ONNX graph surgery → post-training quantization → TensorRT (120 ms → 12 ms @ batch=1, Jetson TX2, FP16)
-- Validated over 6 months of real-world data across industrial and maritime environments
+## Current Technical Direction
 
-**Stack:** InternImage · YOLOv7 · OpenPose · TensorRT · ONNX · Jetson TX2 · PyTorch DDP
+Deepening my expertise in distributed Edge infrastructure, secure device identity, offline-first architectures, fleet lifecycle management and reliable AI deployment.
 
-[link](https://doi.org/10.1016/j.autcon.2025.106231) 
+## Links
 
----
-
+- [Portfolio](https://qwerteleven.github.io/leopoldolopez.github.io/)
+- [LinkedIn](https://www.linkedin.com/in/leopoldo-lopez-62a4341b8/)
+- [Google Scholar](https://scholar.google.es/citations?user=gbB0ZbcAAAAJ)
+- [ORCID](https://orcid.org/0000-0002-7066-4393)
